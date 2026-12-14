@@ -128,7 +128,7 @@ public class Main {
                     // Saves the guest's info
                     Guest guest = new Guest(name, phone, email);
 
-                    //Creates a reservation with the guest, room, and dates
+                    // Creates a reservation with the guest, room, and dates
                     Reservation reservation = new Reservation(
                             guest, selectedRoom, checkIn, checkOut);
 
@@ -138,7 +138,7 @@ public class Main {
                     // Marks the room as booked
                     selectedRoom.setAvailable(false);
 
-                    //shows the reservation details
+                    //Shows the reservation details
                     reservation.displayReservation();
 
                     System.out.println("Your reservation is confirmed!");
