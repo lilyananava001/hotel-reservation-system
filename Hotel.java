@@ -31,7 +31,7 @@ public class Hotel {
         for(Room room : rooms) {
         if(room.isAvailable()) {
             System.out.println("Room Number:" + room.getRoomNumber());
-            System.out.println("Room Type" + room.getRoomType());
+            System.out.println("Room Type:" + room.getRoomType());
             System.out.println("Price: $" + room.getPrice());
             System.out.println("---------------------------");
         }
