@@ -8,7 +8,7 @@ public class Hotel {
     private ArrayList<Room> rooms;
     private ArrayList<Reservation> reservations;
 
-    // set up the hotel and create the lists
+    // Set up the hotel and create the lists
     public Hotel(String hotelName) {
         this.hotelName = hotelName;
         rooms = new ArrayList<>();
