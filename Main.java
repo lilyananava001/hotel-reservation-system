@@ -77,7 +77,7 @@ public class Main {
                 // Sets the date format for the reservation
                 DateTimeFormatter formatter =
                         DateTimeFormatter.ofPattern("MM/dd/yyyy");
-
+                // starts as false because the dates have not been chacked.
                 boolean validDates = false;
 
                 // Checks if the dates were entered correctly
