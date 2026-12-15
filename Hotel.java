@@ -2,7 +2,7 @@ import java.util.ArrayList;
 
 // This class manages the hotel rooms and reservations
 public class Hotel {
-
+    // We use private so that it protects the variables and so other classes can not change it
     // Stores the hotel name, rooms, and reservations
     private String hotelName;
     private ArrayList<Room> rooms;
