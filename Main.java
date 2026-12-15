@@ -1,5 +1,8 @@
+// allows us to get info typed by user
 import java.util.Scanner;
+//allows our program to work with dates
 import java.time.LocalDate;
+// allows us to format how dates appear
 import java.time.format.DateTimeFormatter;
 
 public class Main {
