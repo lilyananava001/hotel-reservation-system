@@ -1,3 +1,4 @@
+// allows us to store multiple objects in a list
 import java.util.ArrayList;
 
 // This class manages the hotel rooms and reservations
